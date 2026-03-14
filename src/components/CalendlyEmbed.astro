@@ -1,15 +1,17 @@
 ---
 interface Props {
-  type: 'soraya' | 'jose' | 'soraya-parejas' | 'jose-parejas';
+  type: 'daniel' | 'jose' | 'adrian' | 'daniel-parejas' | 'jose-parejas' | 'adrian-parejas';
 }
 
 const { type } = Astro.props;
 
 const urls: Record<string, string> = {
-  'soraya': 'https://calendly.com/leganes/primera-consulta?hide_event_type_details=1&hide_gdpr_banner=1',
-  'jose': 'https://calendly.com/joseluistodoli/primera-consulta?hide_event_type_details=1&hide_gdpr_banner=1',
-  'soraya-parejas': 'https://calendly.com/leganes/primera-consulta-leganes-clon?hide_event_type_details=1&hide_gdpr_banner=1',
-  'jose-parejas': 'https://calendly.com/joseluistodoli/primera-consulta-pareja?hide_event_type_details=1&hide_gdpr_banner=1',
+  'daniel': 'https://calendly.com/d/z6m-6tt-q55/primera-consulta?hide_event_type_details=1&hide_gdpr_banner=1',
+  'jose': 'https://calendly.com/joseluistodoli/primera-consulta-mostoles?hide_event_type_details=1&hide_gdpr_banner=1',
+  'adrian': 'https://calendly.com/20nutricionistaio/primera-consulta-mostoles?hide_event_type_details=1&hide_gdpr_banner=1',
+  'daniel-parejas': 'https://calendly.com/nutricionistaenmostoles/primera-consulta-clon?hide_event_type_details=1&hide_gdpr_banner=1',
+  'jose-parejas': 'https://calendly.com/joseluistodoli/primera-consulta-2-personas-mostoles?hide_event_type_details=1&hide_gdpr_banner=1',
+  'adrian-parejas': 'https://calendly.com/20nutricionistaio/primera-consulta-2-personas-clon?hide_event_type_details=1&hide_gdpr_banner=1',
 };
 
 const calendlyUrl = urls[type];

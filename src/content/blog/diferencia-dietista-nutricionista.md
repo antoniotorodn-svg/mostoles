@@ -88,5 +88,5 @@ En nuestra [consulta](/) trabajamos con cada paciente de forma individualizada, 
 ## Artículos relacionados
 
 - [¿Cuándo acudir a un nutricionista? 7 señales que no debes ignorar](/blog/cuando-acudir-nutricionista)
-- [Cómo elegir el mejor nutricionista en Leganés](/blog/como-elegir-nutricionista-leganes)
+- [Nutricionista en Móstoles: guía completa para elegir bien](/blog/nutricionista-mostoles-guia)
 - [Tu primera consulta con el nutricionista: qué esperar y cómo prepararte](/blog/primera-consulta-nutricionista)

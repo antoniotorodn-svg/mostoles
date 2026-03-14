@@ -4,7 +4,8 @@ import compress from 'astro-compress';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://nutricionistaenleganes.com',
+  site: 'https://nutricionista.io',
+  base: '/nutricionista-en-mostoles',
   build: {
     inlineStylesheets: 'always'
   },
